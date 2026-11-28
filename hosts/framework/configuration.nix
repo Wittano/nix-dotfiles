@@ -125,6 +125,18 @@ in
                 type = "discord";
               };
               wireguard.enable = true;
+              fish = {
+                completions.mirrorOutput = strings.optionalString config.services.xserver.enable ''
+                  for output in (find /sys/devices -name "edid" | cut -f 8 -d '/' | cut -f 2- -d '-');
+                    complete -c mirrorOutput -f -a "$output"
+                  end
+                '';
+                functions.mirrorOutput =
+                  if config.services.xserver.enable then
+                    "xrandr --output $argv[1] --same-as eDP-1"
+                  else
+                    "nix run nixpkgs#wl-mirror -- -F eDP-1";
+              };
             };
           }
         ];
