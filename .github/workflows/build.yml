@@ -1,13 +1,9 @@
 name: Build Wittano nix repository
 run-name: Build Wittano nix repository
 on:
-  repository_dispatch:
-    types: [create-pull-request]
   push:
     branches:
       - "main"
-  pull_request:
-    types: [opened, edited, reopened, synchronize]
 permissions:
   contents: read
 jobs:
@@ -49,4 +45,4 @@ jobs:
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
       - name: "Build packages"
         if: ${{ steps.flake-diff.outputs.raw-diff }}
-        run: "nix build .#packages.x86_64-linux.${{ matrix.packages }}"
+        run: "nix build .#packages.x86_64-linux.default.${{ matrix.packages }}"
