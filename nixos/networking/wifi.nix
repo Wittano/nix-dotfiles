@@ -16,7 +16,7 @@ in
 
     networking.networkmanager.enable = true;
 
-    home-manager.users.wittano.programs.jetbrains.ides = [ "cpp" ];
+    home-manager.users.wittano.programs.jetbrains.ides = lists.optional cfg.enableTpLink [ "cpp" ];
 
     boot = mkIf cfg.enableTpLink {
       kernelPackages = mkForce pkgs.linuxPackages;

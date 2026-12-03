@@ -2,7 +2,7 @@
   inputs,
   lib,
   config,
-  pkgs,
+  unstable,
   ...
 }:
 with lib;
@@ -22,7 +22,7 @@ in
 
     wayland.windowManager.mango = {
       enable = true;
-      package = pkgs.mangowc;
+      package = unstable.mango;
       systemd.enable = true;
     };
 
