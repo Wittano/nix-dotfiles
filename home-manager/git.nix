@@ -26,12 +26,13 @@ in
         enable = true;
         settings = {
           user = {
-            name = "Wittano";
-            email = "radoslaw.ratyna@gmail.com";
+            name = "Radosław Ratyna";
+            email = "wittano501@gmail.com";
           };
           core.editor = "vim";
           init.defaultBranch = "main";
           pull.rebase = true;
+          commit.gpgsign = true;
         };
       };
 
