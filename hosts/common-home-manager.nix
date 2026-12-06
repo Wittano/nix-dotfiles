@@ -75,6 +75,7 @@
     inherit accent flavor;
 
     enable = true;
+    cache.enable = true;
   };
 
   services.dunst.wittano.enable = true;
