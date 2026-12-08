@@ -36,6 +36,11 @@ in
   ];
 
   config = mkIf cfg.enable {
+    nix.settings = {
+      substituters = [ "https://ezkea.cachix.org" ];
+      trusted-public-keys = [ "ezkea.cachix.org-1:ioBmUbJTZIKsHmWWXPe1FSFbeVe+afhfgqgTSNd34eI=" ];
+    };
+
     networking.mihoyo-telemetry.block = mkForce true;
     programs = {
       anime-game-launcher.enable = findGame "genshin";

@@ -12,7 +12,7 @@
 with lib;
 with lib.my;
 let
-  systemVersion = "26.05";
+  systemVersion = "26.11";
 
   networkModule = import (./. + "/${hostname}/networking.nix") { inherit lib; };
   hardwareModule = import (./. + "/${hostname}/hardware.nix") { };

@@ -12,7 +12,7 @@ with lib;
   config = mkIf config.programs.video-edititng.enable {
     home-manager.users.wittano.home.packages = with pkgs; [
       kdePackages.kdenlive
-      audacity
+      unstable.audacity
       unstable.helvum
     ];
 

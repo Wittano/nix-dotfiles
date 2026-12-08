@@ -173,7 +173,6 @@
     </keybind>
     <keybind key="A-Escape">
       <action name="Lower" />
-      <action name="FocusToBottom" />
       <action name="Unfocus" />
     </keybind>
     <keybind key="A-space">
@@ -225,17 +224,6 @@
         </finalactions>
       </action>
     </keybind>
-    <keybind key="C-A-Tab">
-      <action name="NextWindow">
-        <panels>yes</panels>
-        <desktop>yes</desktop>
-        <finalactions>
-          <action name="Focus" />
-          <action name="Raise" />
-          <action name="Unshade" />
-        </finalactions>
-      </action>
-    </keybind>
     <!-- Keybindings for window switching with the arrow keys -->
     <keybind key="W-S-Right">
       <action name="SendToDesktop" to="right" follow="yes" wrap="yes" />
@@ -245,19 +233,11 @@
     </keybind>
     <keybind key="W-w">
       <action name="Execute">
-        <startupnotify>
-          <enabled>true</enabled>
-          <name>rofi</name>
-        </startupnotify>
         <command>rofi -show window</command>
       </action>
     </keybind>
     <keybind key="W-e">
       <action name="Execute">
-        <startupnotify>
-          <enabled>true</enabled>
-          <name>rofi</name>
-        </startupnotify>
         <command>rofi -show drun</command>
       </action>
     </keybind>
@@ -379,10 +359,6 @@
     </keybind>
     <keybind key="XF86Search">
         <action name="Execute">
-          <startupnotify>
-            <enabled>true</enabled>
-            <name>rofi</name>
-          </startupnotify>
           <command>rofi -show drun</command>
         </action>
     </keybind>
@@ -467,7 +443,6 @@
       </mousebind>
       <mousebind button="A-Middle" action="Press">
         <action name="Lower" />
-        <action name="FocusToBottom" />
         <action name="Unfocus" />
       </mousebind>
       <mousebind direction="A-S-Up" action="Scroll">
@@ -494,7 +469,6 @@
           <shaded>no</shaded>
           <then>
             <action name="Shade" />
-            <action name="FocusToBottom" />
             <action name="Unfocus" />
             <action name="Lower" />
           </then>
@@ -520,7 +494,6 @@
       </mousebind>
       <mousebind button="Middle" action="Press">
         <action name="Lower" />
-        <action name="FocusToBottom" />
         <action name="Unfocus" />
       </mousebind>
       <mousebind button="Right" action="Press">
@@ -534,28 +507,24 @@
     <context name="Top">
       <mousebind button="Left" action="Drag">
         <action name="Resize">
-          <edge>top</edge>
         </action>
       </mousebind>
     </context>
     <context name="Left">
       <mousebind button="Left" action="Drag">
         <action name="Resize">
-          <edge>left</edge>
         </action>
       </mousebind>
     </context>
     <context name="Right">
       <mousebind button="Left" action="Drag">
         <action name="Resize">
-          <edge>right</edge>
         </action>
       </mousebind>
     </context>
     <context name="Bottom">
       <mousebind button="Left" action="Drag">
         <action name="Resize">
-          <edge>bottom</edge>
         </action>
       </mousebind>
       <mousebind button="Right" action="Press">
