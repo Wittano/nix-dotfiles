@@ -1,4 +1,4 @@
-{ lib, system, unstable, master, inputs, secretDir, pkgs2605, ... }:
+{ lib, system, unstable, inputs, secretDir, pkgs2605, ... }:
 {
   mkHost = hostname: desktop:
     let
@@ -20,7 +20,7 @@
       inherit system;
 
       specialArgs = {
-        inherit unstable lib inputs system hostname secretDir master desktop pkgs2605;
+        inherit unstable lib inputs system hostname secretDir desktop pkgs2605;
         templateDir = ./../templates;
       };
 

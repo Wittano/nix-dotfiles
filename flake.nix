@@ -6,7 +6,6 @@
     nixpkgs2605.url = "github:NixOS/nixpkgs/nixos-26.05";
     expert-ls.url = "github:elixir-lang/expert";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nixpkgs-master.url = "github:NixOS/nixpkgs/master";
     determinate = {
       url = "https://flakehub.com/f/DeterminateSystems/determinate/*";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -73,7 +72,6 @@
       pkgs = mkPkgs inputs.nixpkgs;
       pkgs2605 = mkPkgs inputs.nixpkgs2605;
       unstable = mkPkgs inputs.nixpkgs-unstable;
-      master = mkPkgs inputs.nixpkgs-master;
 
       lib = nixpkgs.lib.extend (
         sefl: super: {
@@ -87,7 +85,6 @@
               system
               inputs
               unstable
-              master
               ;
           };
         }

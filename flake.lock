@@ -631,22 +631,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-master": {
-      "locked": {
-        "lastModified": 1796708410,
-        "narHash": "sha256-6eo6gTexFVoYjEt04WFgM7gQtZrYKOydwDdV3WN1Sek=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "2abeb8c5476ea35bdc51840b6567ca0ecb814230",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "master",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs-regression": {
       "locked": {
         "lastModified": 1643052045,
@@ -850,7 +834,6 @@
         "nix-index-database": "nix-index-database",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_4",
-        "nixpkgs-master": "nixpkgs-master",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nixpkgs2605": "nixpkgs2605",
         "nixvim": "nixvim",
