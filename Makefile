@@ -1,11 +1,15 @@
-activate:
+remove-invalid-backup:
+	rm -r ~/.config/tint2.backup || echo "Missing tint2 backup. Skip remove"
+	rm -f ~/.config/discord/settings.json.backup || echo "Missing settings.json.backup. Skip remove"
+
+activate: remove-invalid-backup
 ifneq (,$(windcard /run/current-system/sw/bin/nh))
 	NIX_BUILD_CORES=$(shell nproc) sudo nixos-rebuild switch --flake .#$(PROFILE) --specialisation $(THEME_MODE)-theme || systemctl restart home-manager-$(shell whoami).service
 else
 	nh os switch --cores $(shell nproc) --no-update-lock-file --specialisation $(THEME_MODE)-theme .#$(PROFILE) || systemctl restart home-manager-$(shell whoami).service
 endif
 
-activate-wayland:
+activate-wayland: remove-invalid-backup
 ifneq (,$(windcard /run/current-system/sw/bin/nh))
 		NIX_BUILD_CORES=$(shell nproc) sudo nixos-rebuild switch --flake .#$(PROFILE) --specialisation $(THEME_MODE)-theme
 else
