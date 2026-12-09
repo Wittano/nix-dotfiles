@@ -2,6 +2,7 @@
   config,
   pkgs,
   lib,
+  pkgs2605,
   ...
 }:
 with lib;
@@ -56,7 +57,7 @@ in
       };
       home = {
         packages = with pkgs; [
-          openbox-menu
+          pkgs2605.openbox-menu
           lxmenu-data
           lxsession
           obconf
