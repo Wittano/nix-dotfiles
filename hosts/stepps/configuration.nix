@@ -123,6 +123,9 @@ in
         };
 
         programs = {
+          feh.wittano.wallpapers = [
+            ./../../home-manager/wallpapers/67.jpg
+          ];
           feishin.enable = true;
           wireguard.enable = true;
           nemo.enable = true;

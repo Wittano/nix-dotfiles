@@ -115,6 +115,9 @@ in
                 ui_font_size = mkForce 18;
                 buffer_font_size = mkForce 18;
               };
+              feh.wittano.wallpapers = [
+                ./../../home-manager/wallpapers/6.jpg
+              ];
               waybar.wittano.mode = "laptop";
               virutal-keyboard.enable = true;
               spotify.enable = true;

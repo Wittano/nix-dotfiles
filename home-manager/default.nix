@@ -30,7 +30,6 @@
     ./kitty.nix
     ./lutris.nix
     ./neovim.nix
-    ./nitrogen.nix
     ./picom.nix
     ./polybar.nix
     ./qt.nix

@@ -134,6 +134,10 @@ in
               vivaldi.wittano.enableAutostart = true;
               pomodoro.enable = true;
               games.enable = true;
+              feh.wittano.wallpapers = [
+                ./../../home-manager/wallpapers/66.jpg
+                ./../../home-manager/wallpapers/gundam.png
+              ];
             };
           }
         ];

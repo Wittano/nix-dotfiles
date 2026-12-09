@@ -38,7 +38,7 @@ in
       xdg.configFile."qtile".source = ./.;
       desktop.autostart.enable = true;
       programs = {
-        nitrogen.wittano.enable = true;
+        feh.wittano.enable = true;
         jetbrains.ides = [ "python" ];
         rofi.wittano = {
           enable = true;

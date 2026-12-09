@@ -74,7 +74,7 @@ in
         "openbox/rc.xml".source = ./rc.xml;
         "tint2".source = ./tint2;
       };
-      programs.nitrogen.wittano.enable = true;
+      programs.feh.wittano.enable = true;
 
       services = {
         redshift.wittano.enable = true;

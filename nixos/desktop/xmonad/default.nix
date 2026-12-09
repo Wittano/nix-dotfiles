@@ -37,7 +37,7 @@ in
       home.packages = with pkgs; [ flameshot ];
 
       programs = {
-        nitrogen.wittano.enable = true;
+        feh.wittano.enable = true;
         xmobar = {
           enable = true;
           package = unstable.xmobar;
