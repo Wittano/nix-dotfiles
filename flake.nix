@@ -98,6 +98,7 @@
         pc-labwc = lib.my.hosts.mkHost "pc" "labwc";
         pc-bspwm = lib.my.hosts.mkHost "pc" "bspwm";
         pc-mangowc = lib.my.hosts.mkHost "pc" "mangowc";
+        pc-gnome = lib.my.hosts.mkHost "pc" "gnome";
 
         framework-xmonad = lib.my.hosts.mkHost "framework" "xmonad";
         framework-openbox = lib.my.hosts.mkHost "framework" "openbox";
@@ -105,6 +106,7 @@
         framework-labwc = lib.my.hosts.mkHost "framework" "labwc";
         framework-bspwm = lib.my.hosts.mkHost "framework" "bspwm";
         framework-mangowc = lib.my.hosts.mkHost "framework" "mangowc";
+        framework-gnome = lib.my.hosts.mkHost "framework" "gnome";
 
         stepps-xmonad = lib.my.hosts.mkHost "stepps" "xmonad";
         stepps-openbox = lib.my.hosts.mkHost "stepps" "openbox";
@@ -112,6 +114,7 @@
         stepps-labwc = lib.my.hosts.mkHost "stepps" "labwc";
         stepps-bspwm = lib.my.hosts.mkHost "stepps" "bspwm";
         stepps-mangowc = lib.my.hosts.mkHost "stepps" "mangowc";
+        stepps-gnome = lib.my.hosts.mkHost "stepps" "gnome";
       };
       packages.${system} = {
         default = pkgs.callPackage ./pkgs { };

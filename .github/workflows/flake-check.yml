@@ -51,16 +51,19 @@ jobs:
           - pc-qtile
           - pc-xmonad
           - pc-mangowc
+          - pc-gnome
           - stepps-bspwm
           - stepps-labwc
           - stepps-qtile
           - stepps-xmonad
           - stepps-mangowc
+          - stepps-gnome
           - framework-bspwm
           - framework-labwc
           - framework-qtile
           - framework-xmonad
           - framework-mangowc
+          - framework-gnome
     steps:
       - uses: actions/checkout@v6.0.3
       - uses: cachix/install-nix-action@v31
