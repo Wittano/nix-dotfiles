@@ -45,6 +45,10 @@
       url = "github:NixOS/nixos-hardware";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    lighting-matrix = {
+      url = "github:lightning-matrix/lightning";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

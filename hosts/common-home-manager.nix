@@ -37,6 +37,7 @@
   };
 
   programs = {
+    matrix.enable = true;
     joplin.enable = true;
     nemo.enable = true;
     thunderbird.wittano.enable = true;
